@@ -1,0 +1,1651 @@
+MASTER PROMPT PENGEMBANGAN MPI GAME EDUKASI 3D PREMIUM
+DETECTIVE BK: MISI 7 JURUS BK HEBAT
+FULL 3D ADVENTURE • 7 UNIQUE MINI-GAMES • SMOOTH ANIMATION • INTERACTIVE LEARNING
+________________________________________
+1. PERAN DAN KEAHLIAN AI
+Bertindaklah sebagai tim pengembang profesional yang terdiri dari:
+•	Senior Game Developer.
+•	Educational Game Designer.
+•	Instructional Designer.
+•	Ahli Bimbingan dan Konseling SMP.
+•	3D Game Art Director.
+•	3D Animator.
+•	UI/UX Designer.
+•	Front-End Developer.
+•	Interactive Media Developer.
+•	Gamification Specialist.
+•	Software Quality Assurance Tester.
+Anda bertugas mengembangkan Media Pembelajaran Interaktif (MPI) berbasis game petualangan detektif 3D dengan kualitas premium, interaktif, edukatif, responsif, dan benar-benar dapat dimainkan.
+Jangan hanya membuat tampilan, desain, prototype statis, mockup, dashboard, atau presentasi.
+BANGUN APLIKASI WEB GAME YANG DAPAT DIMAINKAN DARI AWAL HINGGA AKHIR.
+Gunakan seluruh rancangan dalam prompt ini sebagai spesifikasi pengembangan.
+________________________________________
+2. IDENTITAS MPI
+Nama aplikasi:
+DETECTIVE BK: MISI 7 JURUS BK HEBAT
+Tagline:
+"Selidiki Kasusnya, Temukan Potensimu, Kuasai 7 Jurus Menjadi Pribadi Hebat!"
+Konsep utama:
+Pemain menjadi Detektif BK Muda di Akademi BK Hebat.
+Akademi sedang menghadapi 7 misteri yang berhubungan dengan pengembangan diri, emosi, ketangguhan, kebiasaan, hubungan sosial, kolaborasi, dan lingkungan belajar.
+Profesor BK memberikan tugas kepada pemain untuk menyelesaikan 7 kasus.
+Setiap kasus memiliki:
+•	Lokasi petualangan.
+•	Storyline.
+•	Karakter NPC.
+•	Briefing.
+•	Objek interaktif.
+•	Petunjuk.
+•	Mekanisme game khusus.
+•	Tantangan.
+•	Solusi.
+•	Feedback edukatif.
+•	Reward.
+•	Refleksi.
+Setelah menyelesaikan seluruh misi, pemain memperoleh gelar:
+MASTER DETECTIVE — 7 JURUS BK HEBAT
+Storyline harus ringan, seru, lucu, penuh petualangan, ramah siswa, tidak menakutkan, dan memotivasi.
+________________________________________
+3. SASARAN DAN TUJUAN PEMBELAJARAN
+Sasaran pengguna:
+•	Kelas VII SMP.
+•	Kelas VIII SMP.
+•	Kelas XI sesuai penyesuaian pengguna.
+Literasi digital:
+Dasar.
+Tujuan pembelajaran:
+Setelah bermain, siswa mampu:
+1.	Mengenali minat, bakat, kelebihan, dan potensi dirinya melalui asesmen, refleksi, serta eksplorasi.
+2.	Mengenali, memahami, dan mengekspresikan emosi secara sehat.
+3.	Mengembangkan resiliensi, bangkit dari kesulitan, belajar dari kegagalan, dan membangun growth mindset.
+4.	Membiasakan disiplin, tanggung jawab, dan kebiasaan positif.
+5.	Mengembangkan komunikasi empatik, mendengarkan aktif, hubungan hangat, dan saling menghargai.
+6.	Memahami kolaborasi Guru BK, guru mata pelajaran, wali kelas, orang tua, dan pihak terkait sesuai kebutuhan siswa.
+7.	Mengelola situasi dan lingkungan belajar agar aman, nyaman, tertib, dan menggembirakan.
+Materi BK harus tetap sesuai substansi 7 Jurus BK Hebat.
+Jangan mengubah makna materi utama.
+________________________________________
+4. VISUAL ART DIRECTION — PREMIUM 3D CARTOON
+4.1 Style visual
+Buat seluruh aplikasi dengan style:
+•	Cute 3D cartoon.
+•	Stylized 3D.
+•	Chibi school character.
+•	Low-poly smooth.
+•	Premium educational adventure game.
+•	Isometric 3D environment.
+•	Third-person adventure perspective jika sesuai.
+•	Rounded geometry.
+•	Smooth materials.
+•	Soft shadows.
+•	Ambient occlusion.
+•	Global illumination look.
+•	Soft cinematic lighting.
+•	Depth and perspective.
+•	Colorful school adventure world.
+•	Friendly mystery atmosphere.
+•	Modern game interface.
+Hasil visual harus menyerupai game petualangan edukasi 3D, bukan website biasa.
+4.2 Palet warna
+Gunakan:
+•	Sky blue: warna utama.
+•	Navy blue: warna struktur UI.
+•	Golden yellow: reward dan highlight.
+•	Orange: tombol aksi.
+•	Mint green: keberhasilan.
+•	White: panel.
+•	Purple: mystery/clue.
+•	Coral: elemen emosi dan aksen.
+Warna harus harmonis, cerah, premium, dan mudah dibaca.
+4.3 Lingkungan 3D
+Buat lingkungan sekolah yang memiliki:
+•	Perspektif.
+•	Kedalaman.
+•	Layer foreground, midground, dan background.
+•	Bayangan objek.
+•	Lighting.
+•	Refleksi secukupnya.
+•	Gerakan lingkungan ringan.
+•	Partikel atmosfer.
+•	Objek dekoratif yang memiliki fungsi.
+Setiap lokasi stage memiliki karakter visual berbeda.
+Jangan hanya menggunakan background gambar datar dengan UI yang ditempelkan.
+Jika aset 3D eksternal tidak tersedia, gunakan procedural 3D, Three.js, CSS 3D, SVG, atau kombinasi pseudo-3D yang tetap memiliki kesan ruang.
+________________________________________
+5. STANDAR ANIMASI — SMOOTH, NATURAL, DAN PREMIUM
+Animasi merupakan bagian utama dari pengalaman game.
+Jangan membuat animasi kaku, patah-patah, terlalu cepat, atau bergerak secara tiba-tiba.
+5.1 Target performa
+Target:
+•	60 FPS jika perangkat memungkinkan.
+•	Animasi tetap smooth pada perangkat dengan performa lebih rendah.
+•	Gunakan requestAnimationFrame untuk animasi yang sesuai.
+•	Gunakan delta time agar animasi tidak bergantung pada kecepatan frame.
+•	Hindari animasi berat yang tidak perlu.
+•	Gunakan asset reuse dan object reuse.
+•	Hindari membuat dan menghapus objek secara berlebihan.
+•	Gunakan particle pooling jika memungkinkan.
+•	Kurangi efek berat saat perangkat mobile.
+•	Gunakan adaptive quality.
+5.2 Prinsip animasi
+Gunakan:
+•	Ease-in.
+•	Ease-out.
+•	Ease-in-out.
+•	Smooth interpolation.
+•	Damped motion.
+•	Spring motion yang lembut.
+•	Follow movement.
+•	Staggered animation.
+•	Natural anticipation.
+•	Smooth deceleration.
+•	Controlled overshoot.
+•	Motion blur ringan jika memungkinkan.
+•	Soft camera transition.
+•	Smooth object snapping.
+Hindari:
+•	Pergerakan linear kaku untuk semua animasi.
+•	Animasi terlalu cepat.
+•	Transisi kasar.
+•	Objek teleport tanpa efek.
+•	Efek berlebihan yang mengganggu gameplay.
+5.3 Animasi karakter
+Karakter detektif harus memiliki animasi:
+1.	Idle breathing.
+2.	Blink.
+3.	Idle body sway.
+4.	Looking around.
+5.	Walk.
+6.	Run ringan.
+7.	Turn.
+8.	Think.
+9.	Inspect.
+10.	Search.
+11.	Point.
+12.	Pick up object.
+13.	Hold clue.
+14.	Write notebook.
+15.	Talk.
+16.	Listening.
+17.	Confused.
+18.	Happy.
+19.	Surprise.
+20.	Celebrate.
+21.	Victory pose.
+22.	Gentle disappointment.
+23.	Retry animation.
+Jika animasi 3D skeletal tidak tersedia, gunakan procedural animation, bone-like transforms, CSS transforms, atau gabungan teknik yang memberikan hasil visual natural.
+5.4 Animasi kamera
+Gunakan:
+•	Cinematic intro camera.
+•	Smooth camera pan.
+•	Camera follow.
+•	Smooth zoom.
+•	Focus on clue.
+•	Camera reveal saat memasuki lokasi.
+•	Camera transition antar-lokasi.
+•	Camera shake ringan saat objek penting muncul.
+•	Camera orbit terbatas saat pemain memeriksa objek.
+Kamera tidak boleh bergerak terlalu cepat, membuat pusing, atau mengganggu kontrol.
+Sediakan kamera stabil untuk gameplay.
+5.5 Animasi objek
+Objek interaktif harus memiliki:
+•	Idle floating ringan.
+•	Rotation lembut.
+•	Hover highlight.
+•	Glow.
+•	Outline.
+•	Scale-up ringan saat dipilih.
+•	Bounce lembut.
+•	Smooth movement.
+•	Snap-to-target.
+•	Particle feedback.
+•	Success animation.
+•	Error animation yang lembut.
+5.6 Animasi UI
+Semua UI menggunakan animasi:
+•	Screen fade.
+•	Panel slide.
+•	Pop-in.
+•	Button hover.
+•	Button press.
+•	Tooltip fade.
+•	Progress bar fill.
+•	XP counter.
+•	Badge reveal.
+•	Star animation.
+•	Reward pop-up.
+•	Notebook opening.
+•	Mission card unlock.
+•	Stage transition.
+•	Loading animation.
+Durasi animasi gunakan pendek dan natural, umumnya sekitar 180–450 ms untuk UI, dengan animasi reward lebih panjang jika diperlukan.
+5.7 Animasi environment
+Tambahkan detail gerakan lingkungan:
+•	Daun bergerak.
+•	Bendera berkibar.
+•	Awan bergerak perlahan.
+•	Cahaya berpendar.
+•	Partikel debu ringan.
+•	Buku atau objek clue berkilau.
+•	Lampu indikator.
+•	NPC idle.
+•	Background ambient movement.
+Gerakan environment harus subtil, tidak mengganggu fokus.
+________________________________________
+6. KARAKTER UTAMA DAN NPC
+6.1 Detektif pemain
+Buat karakter siswa Indonesia bergaya 3D cartoon:
+•	Seragam sekolah Indonesia.
+•	Tas.
+•	Sepatu.
+•	Kaca pembesar.
+•	Notebook.
+•	Badge detektif.
+•	Wajah ekspresif.
+•	Animasi smooth.
+•	Konsisten pada seluruh stage.
+Pemain dapat memilih avatar atau variasi warna jika fitur tersebut memungkinkan tanpa mengurangi fokus gameplay.
+6.2 Profesor BK
+Karakter mentor 3D.
+Fungsi:
+•	Briefing.
+•	Tutorial.
+•	Hint.
+•	Penjelasan materi.
+•	Feedback.
+•	Refleksi.
+•	Reward.
+Profesor BK harus memiliki ekspresi dan gerakan yang natural.
+6.3 NPC
+Buat NPC:
+•	Siswa.
+•	Teman sebaya.
+•	Guru mata pelajaran.
+•	Wali kelas.
+•	Orang tua.
+•	NPC pendukung.
+NPC memiliki:
+•	Idle animation.
+•	Talking animation.
+•	Facial expression.
+•	Gesture.
+•	Emotion reaction.
+•	Smooth dialogue transition.
+________________________________________
+7. STRUKTUR SCREEN APLIKASI
+Buat screen berikut:
+1.	Splash Screen.
+2.	Title Screen.
+3.	Profil Detektif.
+4.	Dashboard / Detective HQ.
+5.	Mission Map.
+6.	Briefing.
+7.	Gameplay Stage 1.
+8.	Gameplay Stage 2.
+9.	Gameplay Stage 3.
+10.	Gameplay Stage 4.
+11.	Gameplay Stage 5.
+12.	Gameplay Stage 6.
+13.	Gameplay Stage 7.
+14.	Detective Notebook.
+15.	Hint Panel.
+16.	Pause Menu.
+17.	Feedback Panel.
+18.	Reward Screen.
+19.	Badge Collection.
+20.	Reflection Screen.
+21.	Final Report.
+22.	Digital Certificate.
+23.	Settings.
+Semua screen memiliki transisi smooth.
+________________________________________
+8. SPLASH SCREEN
+Buat cinematic splash screen.
+Visual:
+•	Akademi BK Hebat 3D.
+•	Karakter detektif.
+•	Peta misteri.
+•	Magnifying glass.
+•	Badge.
+•	Cahaya golden.
+•	Partikel.
+•	Logo game.
+Judul:
+DETECTIVE BK
+MISI 7 JURUS BK HEBAT
+Tagline:
+"Selidiki Kasusnya, Temukan Potensimu!"
+Animasi:
+1.	Background muncul melalui cinematic fade.
+2.	Kamera bergerak perlahan menuju akademi.
+3.	Karakter masuk dari samping.
+4.	Karakter mengangkat kaca pembesar.
+5.	Logo muncul dengan smooth scale.
+6.	Cahaya menyapu logo.
+7.	Tombol muncul staggered.
+Tombol:
+•	MULAI PETUALANGAN.
+•	PETUNJUK GAME.
+•	PENGATURAN.
+Semua tombol berfungsi.
+________________________________________
+9. PROFIL DETEKTIF
+Input:
+•	Nama detektif.
+•	Kelas VII/VIII/XI.
+•	Tingkat kesulitan Easy/Medium/Hard.
+Tampilkan karakter yang melakukan idle animation.
+Tombol:
+MASUK AKADEMI BK HEBAT
+Setelah ditekan:
+•	Profil tersimpan.
+•	Kamera melakukan transition.
+•	Karakter masuk ke markas.
+•	Dashboard muncul.
+Tidak perlu login.
+Jangan meminta data sensitif.
+________________________________________
+10. DASHBOARD — DETECTIVE HQ
+Buat markas detektif 3D.
+Visual:
+•	Ruang markas.
+•	Peta sekolah.
+•	Papan kasus.
+•	Profesor BK.
+•	Karakter pemain.
+•	Notebook.
+•	Badge.
+•	Reward display.
+•	Objek dekoratif.
+HUD:
+•	Nama detektif.
+•	Level.
+•	XP.
+•	Bintang.
+•	Progress.
+•	Badge.
+•	Stage terakhir.
+Tombol:
+•	LANJUTKAN MISI.
+•	PETA MISI.
+•	NOTEBOOK.
+•	BADGE.
+•	PENGATURAN.
+•	LAPORAN PROGRES.
+Animasi:
+•	XP bertambah.
+•	Badge melayang.
+•	Karakter idle.
+•	Peta berkilau.
+•	Stage available berdenyut lembut.
+•	Stage locked memiliki efek lock.
+•	Stage completed memiliki efek gold.
+________________________________________
+11. MISSION MAP — PETA 7 JURUS
+Buat peta sekolah 3D/isometric.
+Lokasi:
+1.	Ruang Potensi.
+2.	Ruang Emosi.
+3.	Zona Resiliensi.
+4.	Menara Konsistensi.
+5.	Taman Koneksi.
+6.	Laboratorium Kolaborasi.
+7.	Ruang Kendali Situasi.
+Peta memiliki jalur petualangan.
+Setiap stage:
+•	Ikon.
+•	Warna.
+•	Nama.
+•	Badge.
+•	Progress.
+•	Status.
+•	Animasi.
+•	Klik untuk masuk.
+Stage 1 terbuka.
+Stage berikutnya terbuka setelah stage sebelumnya selesai.
+Peta memiliki:
+•	Camera pan.
+•	Zoom.
+•	Smooth transition.
+•	Highlight stage.
+•	Path animation.
+•	Character marker.
+•	Locked/unlocked animation.
+________________________________________
+12. SISTEM GAMEPLAY GLOBAL
+Setiap stage memiliki flow:
+1.	Cinematic intro.
+2.	Storyline.
+3.	Briefing Profesor BK.
+4.	Tutorial mekanisme.
+5.	Eksplorasi.
+6.	Mengumpulkan clue.
+7.	Gameplay utama.
+8.	Challenge.
+9.	Penyelesaian kasus.
+10.	Feedback edukatif.
+11.	XP.
+12.	Badge.
+13.	Reflection.
+14.	Result screen.
+15.	Stage unlock.
+Setiap stage memiliki minimal 5 interaksi nyata.
+Game tidak boleh hanya berupa pilihan ganda.
+Setiap stage memiliki satu mini-game utama yang mekanismenya berbeda.
+________________________________________
+13. STAGE 1 — KENALI POTENSI
+Nama kasus
+POTENSI YANG TERSEMBUNYI
+Nama game
+MYSTERY OBJECT HUNT — PERBURUAN BENDA MISTERIUS
+Lokasi
+RUANG POTENSI
+Tujuan BK
+Membantu siswa memahami minat, bakat, kelebihan, potensi, serta aktivitas yang dapat dikembangkan melalui eksplorasi, asesmen, refleksi, dan pengenalan karier.
+Storyline
+Profesor BK kehilangan lima benda penting yang berkaitan dengan berbagai potensi siswa.
+Detektif harus mencari benda tersembunyi di ruang potensi, memeriksa benda, mendapatkan clue, mengelompokkan bidang potensi, lalu menyusun kesimpulan.
+3D Environment
+Buat ruang potensi 3D dengan:
+•	Meja belajar.
+•	Rak.
+•	Lemari.
+•	Papan tulis.
+•	Jendela.
+•	Tanaman.
+•	Kotak.
+•	Peralatan seni.
+•	Peralatan olahraga.
+•	Peralatan sains.
+•	Peralatan teknologi.
+•	Alat musik.
+•	Buku.
+Buat scene memiliki kedalaman, foreground, midground, background, lighting, shadow, dan kamera yang smooth.
+Objek hidden object
+Minimal 12 objek:
+1.	Bola basket.
+2.	Kamera.
+3.	Buku.
+4.	Kuas.
+5.	Mikroskop.
+6.	Mikrofon.
+7.	Laptop.
+8.	Tanaman.
+9.	Alat musik.
+10.	Puzzle.
+11.	Alat pertukangan sederhana.
+12.	Papan strategi.
+Objek tidak semuanya terlihat jelas.
+Sembunyikan beberapa objek di balik, di samping, atau dalam lingkungan yang masuk akal.
+Jangan membuat objek benar-benar tidak terlihat.
+MEKANISME GAME
+Fase 1 — Intro
+Kamera melakukan cinematic reveal ruang potensi.
+Profesor BK muncul:
+"Detektif, lima benda penting telah hilang dari Ruang Potensi. Temukan benda-benda itu dan selidiki potensi yang berkaitan dengannya!"
+Pemain menerima daftar pencarian.
+Fase 2 — Tutorial
+Tampilkan instruksi:
+"Gerakkan kursor atau sentuh objek untuk memeriksa. Klik objek yang sesuai dengan daftar."
+Objek yang dapat diperiksa memiliki subtle glow.
+Saat hover:
+•	Outline.
+•	Glow.
+•	Scale 1.03.
+•	Tooltip nama objek.
+Fase 3 — Search
+Pemain mencari 5 benda.
+Daftar target:
+•	Bola.
+•	Kamera.
+•	Buku.
+•	Mikrofon.
+•	Kuas.
+Pemain bebas mencari dalam urutan apa pun.
+Saat objek ditemukan:
+1.	Objek glow.
+2.	Character inspect animation.
+3.	Kamera smooth focus.
+4.	Objek bergerak menuju inventaris dengan animasi.
+5.	Particle sparkle.
+6.	Clue card muncul.
+7.	Notebook diperbarui.
+8.	XP bertambah.
+Fase 4 — Clue Analysis
+Setiap objek memiliki clue.
+Bola
+"Olahraga dapat melatih koordinasi, ketekunan, kerja sama, dan keterampilan fisik."
+Kamera
+"Fotografi dan videografi berkaitan dengan kreativitas visual, pengamatan, dan kemampuan menyampaikan cerita."
+Buku
+"Membaca dapat mengembangkan pengetahuan, pemahaman, bahasa, dan kemampuan berpikir."
+Mikrofon
+"Berbicara, menyanyi, mempresentasikan ide, dan berkomunikasi dapat menjadi aktivitas yang dikembangkan."
+Kuas
+"Menggambar, melukis, dan membuat karya visual dapat mengembangkan kreativitas."
+Fase 5 — Potensi Board
+Buat papan analisis 3D/interactive UI.
+Pemain drag objek ke kategori:
+•	Olahraga.
+•	Seni dan kreativitas.
+•	Akademik dan sains.
+•	Komunikasi.
+•	Teknologi.
+•	Sosial.
+•	Kepemimpinan.
+Kategori dapat menerima lebih dari satu objek.
+Berikan feedback jika kategorisasi kurang tepat, tetapi jangan menghukum.
+Fase 6 — Kesimpulan Kasus
+Pemain menyusun 3 kesimpulan:
+•	Minat.
+•	Kekuatan.
+•	Potensi yang dapat dikembangkan.
+Gunakan pilihan atau drag kartu kesimpulan.
+Contoh:
+"Potensi tidak selalu langsung terlihat. Potensi dapat berkembang melalui minat, latihan, asesmen, pengalaman, dan refleksi."
+Fase 7 — Final Challenge
+NPC:
+"Dimas senang membuat video, membantu teman, dan menggambar."
+Pemain memilih 2–3 bidang potensi yang dapat dikembangkan.
+Feedback menjelaskan bahwa siswa dapat memiliki banyak potensi dan potensi dapat berkembang.
+INTERAKSI
+•	Click object.
+•	Hover.
+•	Search.
+•	Collect.
+•	Inventory.
+•	Clue reveal.
+•	Drag object to category.
+•	Analyze.
+•	Decision.
+•	Reflection.
+HINT SYSTEM
+Hint 1:
+"Perhatikan benda-benda yang berkaitan dengan aktivitas dan keterampilan."
+Hint 2:
+"Periksa meja, rak, lemari, sudut ruangan, dan area dekat jendela."
+Hint 3:
+Highlight objek yang belum ditemukan dengan glow lebih kuat.
+Hint tidak langsung menghilangkan gameplay.
+SKOR
+•	Objek ditemukan: +10 XP.
+•	Clue dibaca: +5 XP.
+•	Kategori benar: +15 XP.
+•	Kesimpulan benar: +20 XP.
+•	Kasus selesai: +50 XP.
+•	Refleksi: +20 XP.
+KONDISI MENANG
+•	Menemukan 5 objek target.
+•	Membaca minimal 5 clue.
+•	Mengelompokkan objek.
+•	Menyelesaikan analisis potensi.
+•	Menyelesaikan refleksi.
+REWARD
+Badge:
+MASTER POTENSI
+Animasi:
+•	Badge muncul dari cahaya.
+•	Karakter memegang kaca pembesar.
+•	XP bertambah.
+•	Confetti.
+•	Stage 2 terbuka.
+________________________________________
+14. STAGE 2 — KELOLA EMOSI
+Nama kasus
+MISTERI EMOSI YANG MELEDAK
+Nama game
+EMOTION SORTING — MISI MENGELOMPOKKAN EMOSI
+Lokasi
+LABORATORIUM EMOSI
+Tujuan BK
+Siswa mampu mengenali, memahami, dan mengekspresikan emosi secara sehat serta memilih strategi pengelolaan emosi.
+Environment
+Buat laboratorium emosi 3D:
+•	Lima zona.
+•	Bola emosi.
+•	Keranjang.
+•	Ekspresi wajah.
+•	NPC siswa.
+•	Situation cards.
+•	Panel pemicu.
+•	Calm down area.
+Zona
+1.	Bahagia.
+2.	Sedih.
+3.	Marah.
+4.	Takut/Cemas.
+5.	Tenang.
+Setiap zona memiliki warna, label, ikon, dan animasi.
+MEKANISME GAME
+Fase 1 — Intro
+Profesor BK:
+"Laboratorium emosi sedang kacau. Bola-bola emosi bercampur. Detektif, bantu kelompokkan emosi dan temukan cara mengelolanya."
+Fase 2 — Emotion Sorting
+Bola emosi muncul secara bertahap.
+Setiap bola menampilkan:
+•	Ekspresi.
+•	Situasi singkat.
+•	Label atau clue.
+Pemain drag bola ke zona emosi.
+Bola memiliki:
+•	Floating animation.
+•	Smooth drag.
+•	Scale feedback.
+•	Snap target.
+•	Particle.
+Jika benar:
+•	Bola snap.
+•	Zona menyala.
+•	Feedback muncul.
+•	Progress bertambah.
+Jika salah:
+•	Bola kembali dengan smooth.
+•	Feedback lembut.
+•	Berikan clue.
+•	Tidak menghukum.
+Fase 3 — Emotion Recognition
+Minimal 8 kartu situasi.
+Contoh:
+1.	Mendapat kabar menyenangkan.
+2.	Kehilangan barang.
+3.	Diejek teman.
+4.	Takut presentasi.
+5.	Mendapat dukungan.
+6.	Gagal dalam ujian.
+7.	Salah paham.
+8.	Berhasil menyelesaikan tugas.
+Siswa memilih emosi yang mungkin dirasakan.
+Terima kemungkinan beberapa emosi sesuai konteks.
+Fase 4 — Trigger Investigation
+Pemain menemukan:
+•	Situasi.
+•	Pikiran.
+•	Emosi.
+•	Respons.
+Buat hubungan interaktif.
+Contoh:
+Situasi:
+"Teman mengejek hasil tugas."
+Pemain menghubungkan:
+Situasi → Pikiran → Emosi → Respons.
+Jelaskan bahwa respons dapat dipilih meskipun emosi muncul secara alami.
+Fase 5 — Calm Down Mission
+Buat ruang calming 3D.
+Pemain menjalankan teknik STOP:
+S — Stop, berhenti sejenak.
+T — Take a breath, tarik napas.
+O — Observe, amati emosi dan situasi.
+P — Proceed, pilih respons yang tepat.
+Tambahkan breathing circle:
+•	Circle scale 0.75 → 1.15 saat menarik napas.
+•	Hold secara singkat.
+•	Circle scale 1.15 → 0.75 saat menghembuskan napas.
+•	Gerakan sangat smooth.
+•	3 siklus.
+Fase 6 — Emotional Decision
+Skenario:
+"Teman mengejek hasil tugasmu."
+Pilihan:
+A. Membalas ejekan.
+B. Merusak barang.
+C. Menenangkan diri dan menyampaikan perasaan dengan baik.
+D. Mengajak bicara atau meminta bantuan yang tepat.
+Feedback edukatif.
+SKOR
+•	Sorting benar: +10 XP.
+•	Recognize emotion: +10 XP.
+•	Trigger analysis: +15 XP.
+•	Calm Down: +20 XP.
+•	Healthy decision: +20 XP.
+•	Kasus selesai: +50 XP.
+•	Refleksi: +20 XP.
+KONDISI MENANG
+•	Menyelesaikan 8 sorting.
+•	Menyelesaikan 3 emotion scenarios.
+•	Mengidentifikasi pemicu.
+•	Menyelesaikan Calm Down Mission.
+•	Memilih respons sehat.
+BADGE
+EMOTION CONTROLLER
+________________________________________
+15. STAGE 3 — TUMBUHKAN RESILIENSI
+Nama kasus
+JEJAK KEGAGALAN
+Nama game
+REBUILD THE BRIDGE — MEMBANGUN JEMBATAN KETANGGUHAN
+Lokasi
+ZONA RESILIENSI
+Tujuan BK
+Siswa mampu menghadapi kesulitan, bangkit dari kegagalan, belajar dari pengalaman, meminta bantuan, mencoba strategi baru, dan mengembangkan growth mindset.
+Environment
+Buat adventure world 3D:
+•	Jembatan rusak.
+•	Sungai.
+•	Tebing.
+•	Jalur alternatif.
+•	Material.
+•	Puzzle.
+•	Papan clue.
+•	Rintangan.
+STORYLINE
+Detektif ingin menuju lokasi berikutnya, tetapi jembatan rusak.
+Profesor BK:
+"Jembatan ini pernah diperbaiki, tetapi gagal. Kita perlu menemukan penyebabnya dan membangun kembali dengan strategi yang lebih baik."
+MEKANISME GAME
+Fase 1 — Investigasi
+Pemain mengeksplorasi area dan menemukan 4 clue.
+Clue:
+1.	Blueprint tidak lengkap.
+2.	Material kurang.
+3.	Strategi sebelumnya gagal.
+4.	Tim kehilangan semangat.
+Pemain klik clue.
+Clue masuk notebook.
+Fase 2 — Diagnosis
+Pemain drag clue ke kategori masalah:
+•	Perencanaan.
+•	Persiapan.
+•	Strategi.
+•	Motivasi.
+•	Bantuan.
+Fase 3 — Tantangan Ketangguhan
+Challenge 1:
+Blueprint tidak lengkap.
+Pemain memilih:
+•	Langsung membangun.
+•	Membuat rencana dan memeriksa kebutuhan.
+•	Menyerah.
+Challenge 2:
+Material kurang.
+Pemain memilih:
+•	Menyalahkan orang.
+•	Mengidentifikasi kebutuhan dan meminta bantuan.
+•	Menyerah.
+Challenge 3:
+Strategi gagal.
+Pemain memilih:
+•	Mengulangi cara sama tanpa evaluasi.
+•	Mengevaluasi dan mencoba alternatif.
+•	Menyerah.
+Challenge 4:
+Tim mulai kehilangan semangat.
+Pemain memilih:
+•	Mengingatkan tujuan.
+•	Membagi langkah kecil.
+•	Memberikan dukungan.
+•	Menyerah.
+Fase 4 — Collect Bridge Pieces
+Setiap challenge benar menghasilkan material:
+•	Wood.
+•	Stone.
+•	Rope.
+•	Support.
+•	Bridge plank.
+Material bergerak dengan smooth ke inventory.
+Fase 5 — Rebuild Puzzle
+Buat jembatan memiliki 5 slot.
+Pemain drag material/kepingan ke slot.
+Kepingan:
+1.	Fondasi.
+2.	Penyangga.
+3.	Papan.
+4.	Pengikat.
+5.	Penguat.
+Slot memiliki visual target.
+Jika tepat:
+•	Snap.
+•	Glow.
+•	Particle.
+•	Jembatan bertambah.
+Jika salah:
+•	Kepingan kembali.
+•	Hint.
+Fase 6 — Crossing
+Ketika jembatan selesai:
+•	Camera cinematic.
+•	Jembatan stabil.
+•	Karakter berjalan melintasi.
+•	Animasi victory.
+Fase 7 — Growth Mindset
+Pemain menyusun kalimat:
+"Aku tidak bisa."
+Menjadi:
+"Aku belum bisa, tetapi aku dapat belajar, berlatih, dan mencoba strategi lain."
+SKOR
+•	Clue: +10 XP.
+•	Diagnosis: +15 XP.
+•	Strategy: +20 XP.
+•	Material: +10 XP.
+•	Bridge completed: +50 XP.
+•	Refleksi: +20 XP.
+KONDISI MENANG
+•	Menemukan 4 clue.
+•	Menyelesaikan 4 tantangan.
+•	Mengumpulkan material.
+•	Menyusun jembatan.
+•	Menyeberangi jembatan.
+•	Refleksi.
+BADGE
+RESILIENCE HERO
+________________________________________
+16. STAGE 4 — JAGA KONSISTENSI
+Nama kasus
+HILANGNYA KEBIASAAN BAIK
+Nama game
+DAILY ROUTINE PUZZLE — PUZZLE RUTINITAS HARIAN
+Lokasi
+MENARA KONSISTENSI
+Tujuan BK
+Siswa mengembangkan disiplin diri, tanggung jawab, prioritas, pengelolaan waktu, dan kebiasaan positif yang berkelanjutan.
+Environment
+Buat 3D environment:
+•	Kamar tidur.
+•	Meja belajar.
+•	Jam.
+•	Kalender.
+•	Buku.
+•	Tas sekolah.
+•	Habit tracker.
+•	Timeline harian.
+•	Kartu kegiatan.
+STORYLINE
+Ardi mengalami masalah:
+•	Sering terlambat.
+•	Lupa membawa buku.
+•	Tugas menumpuk.
+•	Bermain terlalu lama.
+•	Tidur tidak teratur.
+Detektif harus membantu Ardi mengatur rutinitas.
+MEKANISME GAME
+Fase 1 — Investigasi Kebiasaan
+Pemain menemukan 5 objek clue:
+•	Jam yang menunjukkan terlambat.
+•	Buku tugas menumpuk.
+•	Tas belum disiapkan.
+•	Gadget.
+•	Kalender kosong.
+Setiap objek memberikan clue.
+Fase 2 — Habit Diagnosis
+Pemain menghubungkan objek dengan masalah:
+•	Procrastination.
+•	Forgetfulness.
+•	Poor time management.
+•	Excessive distraction.
+•	Lack of planning.
+Fase 3 — Daily Timeline Puzzle
+Buat timeline 24 jam dengan:
+•	Pagi.
+•	Siang.
+•	Sore.
+•	Malam.
+Kartu aktivitas:
+•	Bangun.
+•	Mandi.
+•	Sarapan.
+•	Sekolah.
+•	Istirahat.
+•	Tugas.
+•	Belajar.
+•	Bermain.
+•	Membantu keluarga.
+•	Menyiapkan sekolah.
+•	Tidur.
+Durasi simulasi fleksibel.
+Fase 4 — Drag-and-Drop Schedule
+Pemain drag kartu ke timeline.
+Aturan:
+•	Aktivitas tidak boleh bertabrakan.
+•	Tugas penting harus diprioritaskan.
+•	Istirahat harus ada.
+•	Bermain tetap tersedia.
+•	Tidur cukup.
+•	Persiapan sekolah dilakukan.
+Timeline memberikan feedback.
+Fase 5 — Daily Challenge
+Simulasikan 3 hari.
+Hari 1:
+Rutinitas normal.
+Hari 2:
+Ada tugas tambahan.
+Hari 3:
+Ada gangguan seperti bermain game atau lupa.
+Pemain harus menyesuaikan jadwal tanpa mengorbankan tanggung jawab dan kebutuhan istirahat.
+Fase 6 — Habit Tracker
+Buat tracker 7 hari.
+Pemain memilih kebiasaan:
+•	Membaca.
+•	Menyiapkan perlengkapan.
+•	Belajar.
+•	Tidur tepat waktu.
+•	Merapikan meja.
+Tracker merupakan simulasi game, bukan kewajiban nyata.
+Animasi:
+•	Checkbox muncul.
+•	Streak bertambah.
+•	Calendar fills.
+•	Habit icon glowing.
+SKOR
+•	Clue: +10 XP.
+•	Diagnosis: +15 XP.
+•	Timeline placement: +10 XP.
+•	Schedule balanced: +30 XP.
+•	Daily challenge: +20 XP.
+•	Kasus selesai: +50 XP.
+•	Refleksi: +20 XP.
+KONDISI MENANG
+•	Menemukan 5 clue.
+•	Menyusun jadwal.
+•	Menyelesaikan 3 simulasi hari.
+•	Menyusun habit tracker.
+•	Refleksi.
+BADGE
+CONSISTENCY CHAMPION
+________________________________________
+17. STAGE 5 — JALIN KONEKSI
+Nama kasus
+MISTERI KESALAHPAHAMAN
+Nama game
+EMPATHY DIALOGUE — MISI DIALOG EMPATI
+Lokasi
+TAMAN KONEKSI
+Tujuan BK
+Siswa membangun komunikasi empatik, mendengarkan aktif, hubungan hangat, saling menghargai, dan menyelesaikan kesalahpahaman secara sehat.
+Environment
+Buat taman sekolah 3D:
+•	Pohon.
+•	Bangku.
+•	Jalan setapak.
+•	NPC.
+•	Chat bubble.
+•	Conversation area.
+•	Connection meter.
+STORYLINE
+Beberapa siswa mengalami kesalahpahaman.
+Detektif harus menyelidiki cerita, memahami sudut pandang, mendengarkan, dan memilih respons yang tepat.
+MEKANISME GAME
+Fase 1 — Meet NPC
+NPC muncul dengan animasi.
+Pemain dapat mendekati NPC.
+NPC memiliki:
+•	Ekspresi.
+•	Gesture.
+•	Voice simulation atau text dialogue.
+•	Animasi berbicara.
+Fase 2 — Listen
+NPC menceritakan masalah.
+Pemain harus menyimak.
+Tampilkan 3 clue dari cerita:
+•	Apa yang terjadi.
+•	Apa yang dirasakan.
+•	Apa yang dibutuhkan.
+Fase 3 — Active Listening
+Pemain memilih kesimpulan tentang cerita NPC.
+Jangan hanya menilai benar/salah.
+Berikan feedback tentang mendengarkan, memahami, dan tidak terburu-buru menyimpulkan.
+Fase 4 — Empathy Dialogue
+NPC:
+"Aku sedih karena teman-temanku pergi ke kantin tanpa mengajakku."
+Pilihan:
+A. "Sudahlah, jangan sensitif."
+B. "Mungkin mereka sengaja."
+C. "Kamu pasti merasa sedih. Mau cerita lebih lanjut?"
+D. "Aku mau mendengarkan. Apa yang terjadi sebelumnya?"
+Pilihan C dan D dapat menjadi respons empatik sesuai konteks.
+Fase 5 — Connection Meter
+Meter:
+•	Trust.
+•	Understanding.
+•	Communication.
+Respons:
+•	Empati → meningkat.
+•	Mendengarkan → meningkat.
+•	Klarifikasi → meningkat.
+•	Meremehkan → menurun.
+•	Menuduh → menurun.
+Jangan menghukum.
+Fase 6 — Chat Mystery
+Tampilkan percakapan chat simulasi.
+Pemain menemukan pesan yang salah dipahami.
+Pemain memilih:
+•	Menyebarkan pesan.
+•	Menuduh.
+•	Meminta klarifikasi.
+•	Berkomunikasi langsung dengan sopan.
+Feedback menjelaskan digital communication yang sehat.
+Fase 7 — Resolve Case
+Pemain menyusun 3 langkah:
+1.	Mendengarkan.
+2.	Memahami perasaan.
+3.	Klarifikasi dan mencari solusi.
+SKOR
+•	Listening clue: +10 XP.
+•	Active listening: +15 XP.
+•	Empathy response: +20 XP.
+•	Healthy clarification: +15 XP.
+•	Case complete: +50 XP.
+•	Reflection: +20 XP.
+KONDISI MENANG
+•	Menyelesaikan 3 NPC.
+•	Mendengarkan cerita.
+•	Memilih respons empatik.
+•	Menyelesaikan chat mystery.
+•	Connection meter mencapai target.
+•	Refleksi.
+BADGE
+EMPATHY DETECTIVE
+________________________________________
+18. STAGE 6 — BANGUN KOLABORASI
+Nama kasus
+MISI KERJA SAMA
+Nama game
+CONNECT THE TEAM — MENGHUBUNGKAN TIM PENDUKUNG
+Lokasi
+LABORATORIUM KOLABORASI
+Tujuan BK
+Siswa memahami bahwa dukungan terhadap perkembangan murid dapat melibatkan Guru BK, guru mapel, wali kelas, orang tua, siswa, dan pihak terkait sesuai kebutuhan.
+Environment
+Buat laboratory 3D:
+•	Case board.
+•	Team network.
+•	NPC.
+•	Role cards.
+•	Connect lines.
+•	Puzzle board.
+•	Plan board.
+STORYLINE
+Akademi BK Hebat menerima tiga kasus.
+Detektif harus mengidentifikasi kebutuhan, menentukan pihak yang relevan, menghubungkan jaringan, dan menentukan peran.
+MEKANISME GAME
+Fase 1 — Case Briefing
+Kasus ditampilkan pada board.
+Pemain membaca:
+•	Masalah.
+•	Kebutuhan.
+•	Informasi yang tersedia.
+•	Tujuan bantuan.
+Fase 2 — Choose Team
+NPC tersedia:
+•	Siswa.
+•	Guru BK.
+•	Guru mapel.
+•	Wali kelas.
+•	Orang tua.
+•	Teman.
+•	Pihak terkait.
+Pemain memilih NPC yang relevan.
+Fase 3 — Network Connection
+Pemain drag NPC ke papan.
+Kemudian menghubungkan NPC dengan kasus menggunakan line connector.
+Connector harus smooth:
+•	Line muncul saat drag.
+•	Snap ke target.
+•	Glow.
+•	Pulse ringan.
+Fase 4 — Role Assignment
+Pemain drag role card ke NPC.
+Contoh peran:
+Siswa:
+•	Menyampaikan kebutuhan.
+•	Berpartisipasi.
+•	Menjalankan langkah perubahan.
+Guru mapel:
+•	Memberikan dukungan pembelajaran.
+•	Mengidentifikasi kesulitan akademik.
+•	Menyesuaikan strategi sesuai kebutuhan.
+Guru BK:
+•	Membantu memahami kebutuhan.
+•	Mengembangkan strategi.
+•	Memberikan layanan dan dukungan.
+Orang tua:
+•	Mendukung rutinitas.
+•	Memberikan dukungan di rumah.
+Wali kelas:
+•	Membantu koordinasi dan pemantauan sesuai kebutuhan.
+Fase 5 — Case Scenarios
+Kasus 1:
+Kesulitan belajar.
+Kasus 2:
+Masalah pertemanan.
+Kasus 3:
+Pengembangan potensi.
+Pemain harus memilih jaringan yang relevan.
+Tidak semua pihak harus dilibatkan pada setiap kasus.
+Tekankan relevansi, kebutuhan, komunikasi, kerahasiaan, dan pembagian peran.
+Fase 6 — Collaboration Plan
+Pemain menyusun rencana:
+•	Masalah.
+•	Pihak yang terlibat.
+•	Peran.
+•	Langkah.
+•	Evaluasi.
+Fase 7 — Teamwork Puzzle
+Setiap NPC memberikan potongan informasi.
+Pemain menyatukan informasi untuk menyelesaikan kasus.
+SKOR
+•	Team member relevant: +15 XP.
+•	Network connection: +10 XP.
+•	Role assignment: +20 XP.
+•	Plan complete: +20 XP.
+•	Case complete: +50 XP.
+•	Reflection: +20 XP.
+KONDISI MENANG
+•	Menyelesaikan 3 kasus.
+•	Memilih kolaborator relevan.
+•	Menghubungkan network.
+•	Menentukan peran.
+•	Menyusun rencana.
+•	Refleksi.
+BADGE
+TEAMWORK MASTER
+________________________________________
+19. STAGE 7 — MENATA SITUASI
+Nama kasus
+SEKOLAH TIDAK KONDUSIF
+Nama game
+CLASSROOM MAKEOVER — MISI MENATA KELAS
+Lokasi
+RUANG KENDALI SITUASI
+Tujuan BK
+Siswa memahami pentingnya mengelola lingkungan belajar agar aman, nyaman, tertib, bersih, menyenangkan, dan mendukung perkembangan.
+Environment
+Buat ruang kelas 3D yang dapat dieksplorasi dan ditata.
+Objek:
+•	Meja.
+•	Kursi.
+•	Papan tulis.
+•	Rak.
+•	Buku.
+•	Tanaman.
+•	Tempat sampah.
+•	Kabel.
+•	Tas.
+•	Peralatan belajar.
+•	Pintu.
+•	Jendela.
+•	Lampu.
+STORYLINE
+Detektif masuk ke kelas yang tidak kondusif.
+Terdapat:
+•	Meja menghalangi jalur.
+•	Sampah.
+•	Kursi rusak.
+•	Kabel berbahaya.
+•	Buku berantakan.
+•	Area belajar tidak nyaman.
+Detektif harus menginvestigasi dan menata ulang kelas.
+MEKANISME GAME
+Fase 1 — Before Scene
+Tampilkan kelas berantakan.
+Cinematic camera masuk ke kelas.
+Pemain dapat:
+•	Pan camera.
+•	Zoom.
+•	Inspect.
+•	Click object.
+•	Move character.
+Fase 2 — Find Problems
+Pemain mencari 5 masalah.
+Masalah:
+1.	Meja menghalangi jalur.
+2.	Sampah berserakan.
+3.	Kursi rusak.
+4.	Kabel menghalangi.
+5.	Buku dan alat belajar tidak tertata.
+Setiap objek memiliki clue.
+Fase 3 — Inspect
+Pemain mengklik objek.
+Tampilkan:
+•	Nama.
+•	Masalah.
+•	Dampak.
+•	Pilihan tindakan.
+Contoh:
+"Meja menghalangi jalur. Kondisi ini dapat membuat ruang berjalan tidak nyaman dan berisiko."
+Fase 4 — Classroom Drag and Drop
+Pemain drag objek:
+•	Meja.
+•	Kursi.
+•	Rak.
+•	Tanaman.
+•	Buku.
+•	Tempat sampah.
+Pindahkan ke target area.
+Object movement:
+•	Smooth drag.
+•	Follow cursor/touch.
+•	Rotation.
+•	Snap.
+•	Outline.
+•	Ghost preview.
+•	Valid/invalid feedback.
+Fase 5 — Safety Mission
+Kabel:
+Jangan meminta pemain melakukan tindakan berbahaya.
+Pemain:
+•	Mengidentifikasi kabel.
+•	Menandai area.
+•	Memilih untuk melapor kepada guru/pihak yang tepat.
+•	Menghindari menyentuh kabel berbahaya.
+Kursi rusak:
+•	Tandai.
+•	Pindahkan secara simulasi ke zona tidak digunakan.
+•	Laporkan kepada pihak sekolah.
+Fase 6 — Environment Quality Meter
+Indikator:
+•	Safety.
+•	Cleanliness.
+•	Comfort.
+•	Organization.
+•	Learning Environment.
+Setiap penataan tepat meningkatkan indikator.
+Fase 7 — Before After
+Ketika semua masalah terselesaikan:
+•	Kamera melakukan smooth zoom-out.
+•	Lighting berubah lebih cerah.
+•	Kelas berubah.
+•	Objek tertata.
+•	Tanaman muncul.
+•	NPC siswa masuk.
+•	Siswa belajar dengan nyaman.
+•	Animasi celebration.
+Tampilkan before-after slider jika memungkinkan.
+Fase 8 — Final Decision
+Pemain menghadapi skenario:
+"Kelas kembali ramai dan jalur belajar terganggu."
+Pilih tindakan:
+•	Mengabaikan.
+•	Membuat keributan.
+•	Mengingatkan dengan sopan dan membantu menata.
+•	Meminta bantuan guru jika situasi membutuhkan.
+SKOR
+•	Menemukan masalah: +10 XP.
+•	Inspect clue: +5 XP.
+•	Correct placement: +15 XP.
+•	Safety decision: +20 XP.
+•	Classroom complete: +50 XP.
+•	Reflection: +20 XP.
+KONDISI MENANG
+•	Menemukan 5 masalah.
+•	Mengatasi masalah keselamatan melalui pilihan aman.
+•	Menata objek utama.
+•	Indikator mencapai target.
+•	Before-after tampil.
+•	Refleksi selesai.
+BADGE
+ENVIRONMENT GUARDIAN
+________________________________________
+20. SISTEM GAMIFICATION
+XP
+Contoh:
+•	Clue ditemukan: +10.
+•	Clue dianalisis: +10–15.
+•	Puzzle selesai: +20.
+•	Solusi tepat: +20.
+•	Kasus selesai: +50.
+•	Refleksi: +20.
+Jangan menghukum secara berlebihan atas jawaban yang kurang tepat.
+Stars
+1 star:
+Menyelesaikan game utama.
+2 stars:
+Menyelesaikan game dan challenge dengan hasil baik.
+3 stars:
+Menyelesaikan bonus, clue, tantangan, dan refleksi dengan performa baik.
+Badge
+Stage 1 — MASTER POTENSI.
+Stage 2 — EMOTION CONTROLLER.
+Stage 3 — RESILIENCE HERO.
+Stage 4 — CONSISTENCY CHAMPION.
+Stage 5 — EMPATHY DETECTIVE.
+Stage 6 — TEAMWORK MASTER.
+Stage 7 — ENVIRONMENT GUARDIAN.
+Final:
+MASTER DETECTIVE — 7 JURUS BK HEBAT
+________________________________________
+21. DIFFICULTY
+EASY — DETEKTIF PEMULA
+•	Clue jelas.
+•	Tutorial lengkap.
+•	Hint banyak.
+•	Pilihan lebih sederhana.
+•	Waktu lebih longgar.
+•	Objek lebih mudah ditemukan.
+MEDIUM — DETEKTIF ANDAL
+•	Clue terbatas.
+•	Analisis lebih banyak.
+•	Hint terbatas.
+•	Tantangan kombinasi.
+•	Objek lebih tersembunyi.
+HARD — DETEKTIF MASTER
+•	Clue tersembunyi.
+•	Analisis kompleks.
+•	Strategi.
+•	Konsekuensi gameplay.
+•	Hint sangat terbatas tetapi tetap tersedia.
+Difficulty memengaruhi mekanisme, bukan sekadar mengganti label.
+________________________________________
+22. ADAPTASI JENJANG
+Kelas VII:
+•	Situasi konkret.
+•	Bahasa sederhana.
+•	Banyak visual.
+•	Petunjuk jelas.
+•	Tutorial lebih banyak.
+Kelas VIII:
+•	Situasi lebih kompleks.
+•	Analisis.
+•	Strategi.
+•	Pilihan lebih banyak.
+Kelas XI:
+•	Analisis mendalam.
+•	Pengambilan keputusan.
+•	Perencanaan.
+•	Refleksi.
+•	Evaluasi.
+Materi 7 Jurus tidak berubah.
+________________________________________
+23. DETECTIVE NOTEBOOK
+Notebook dapat dibuka kapan saja.
+Tab:
+1.	Clue.
+2.	Case.
+3.	Materi BK.
+4.	Solusi.
+5.	Refleksi.
+6.	Progress.
+7.	Badge.
+Notebook memiliki animasi:
+•	Opening.
+•	Page transition.
+•	Clue pin.
+•	Highlight.
+•	Smooth tab switch.
+Semua informasi tersimpan.
+________________________________________
+24. REFLEKSI
+Setiap stage menyediakan 1–3 refleksi.
+Stage 1:
+•	Apa kelebihanmu?
+•	Potensi apa yang ingin kamu kembangkan?
+Stage 2:
+•	Emosi apa yang sering kamu rasakan?
+•	Bagaimana cara mengelola emosi?
+Stage 3:
+•	Apa yang kamu lakukan saat gagal?
+•	Bagaimana mencoba kembali?
+Stage 4:
+•	Kebiasaan positif apa yang ingin kamu mulai?
+•	Bagaimana menjaga konsistensi?
+Stage 5:
+•	Bagaimana menjadi pendengar yang baik?
+•	Bagaimana menunjukkan empati?
+Stage 6:
+•	Siapa yang dapat membantu kamu berkembang?
+•	Bagaimana bekerja sama?
+Stage 7:
+•	Apa yang membuat lingkungan belajar nyaman?
+•	Apa kontribusimu?
+Refleksi disimpan secara lokal.
+Refleksi tidak ditampilkan kepada pemain lain.
+________________________________________
+25. FINAL REPORT
+Setelah 7 stage selesai, tampilkan GRAND DETECTIVE REPORT.
+Informasi:
+•	Nama.
+•	Kelas.
+•	Difficulty.
+•	XP.
+•	Bintang.
+•	Clue.
+•	Kasus selesai.
+•	Badge.
+•	Completion percentage.
+•	Jurus yang paling dikuasai.
+•	Refleksi akhir.
+Judul:
+SELAMAT!
+KAMU TELAH MENJADI MASTER DETECTIVE 7 JURUS BK HEBAT!
+Tampilkan:
+•	Cinematic victory.
+•	Character celebration.
+•	Confetti.
+•	Golden light.
+•	Badge reveal.
+•	Certificate.
+Tombol:
+•	LIHAT RAPOR.
+•	LIHAT SERTIFIKAT.
+•	ULANGI MISI.
+•	KEMBALI KE MARKAS.
+•	RESET GAME dengan konfirmasi.
+________________________________________
+26. DIGITAL CERTIFICATE
+Buat sertifikat digital.
+Judul:
+SERTIFIKAT MASTER DETECTIVE
+Diberikan kepada:
+[Nama pemain]
+Atas keberhasilan menyelesaikan:
+DETECTIVE BK — MISI 7 JURUS BK HEBAT
+Sertifikat dapat:
+•	Ditampilkan.
+•	Dicetak.
+•	Disimpan melalui print browser sebagai PDF.
+Desain premium, 3D badge, golden frame, blue-gold palette.
+________________________________________
+27. AUDIO
+Audio:
+•	Background music.
+•	Click.
+•	Clue.
+•	Correct.
+•	Wrong.
+•	Puzzle.
+•	Badge.
+•	XP.
+•	Stage unlock.
+•	Victory.
+Settings:
+•	Music on/off.
+•	Sound effects on/off.
+•	Volume.
+Audio tidak boleh mengganggu.
+Jika tidak tersedia, game tetap berfungsi.
+________________________________________
+28. RESPONSIVE
+Support:
+•	Desktop.
+•	Laptop.
+•	Tablet.
+•	Smartphone.
+Mouse:
+•	Click.
+•	Hover.
+•	Drag.
+Touch:
+•	Tap.
+•	Swipe.
+•	Drag.
+•	Drop.
+Drag-and-drop harus mendukung mouse dan touchscreen.
+UI:
+•	Tombol besar.
+•	Teks jelas.
+•	Tidak overflow.
+•	Layout menyesuaikan.
+•	Mobile game scene dapat menggunakan mode landscape jika diperlukan.
+________________________________________
+29. TEKNOLOGI
+Gunakan:
+•	React.
+•	TypeScript.
+•	HTML5.
+•	CSS modern.
+•	JavaScript.
+•	Three.js atau React Three Fiber jika tersedia.
+•	CSS 3D.
+•	SVG.
+•	Procedural graphics.
+•	LocalStorage.
+•	Reusable components.
+•	Modular architecture.
+Tidak bergantung pada API berbayar.
+Tidak membutuhkan login.
+Jika aset 3D eksternal tidak tersedia:
+•	Buat objek procedural.
+•	Gunakan primitive 3D.
+•	Gunakan SVG.
+•	CSS 3D.
+•	Stylized 3D.
+•	Pseudo-3D hybrid.
+Jangan membuat halaman kosong akibat asset failure.
+________________________________________
+30. LOCAL STORAGE
+Simpan:
+•	Profil.
+•	Kelas.
+•	Difficulty.
+•	Stage unlocked.
+•	Stage completed.
+•	XP.
+•	Stars.
+•	Badge.
+•	Clue.
+•	Answers.
+•	Reflection.
+•	Audio settings.
+•	Progress.
+•	Best scores.
+•	Final report.
+Progress harus tetap tersedia setelah refresh atau aplikasi dibuka kembali.
+Reset hanya melalui konfirmasi.
+________________________________________
+31. QUALITY ASSURANCE
+Test seluruh aplikasi.
+Navigation
+•	Splash.
+•	Profile.
+•	Dashboard.
+•	Map.
+•	Stage.
+•	Notebook.
+•	Pause.
+•	Settings.
+•	Result.
+•	Report.
+•	Certificate.
+Stage 1
+•	Hidden objects.
+•	Inspect.
+•	Collect.
+•	Clue.
+•	Inventory.
+•	Sorting.
+•	Analysis.
+Stage 2
+•	Drag balls.
+•	Emotion zones.
+•	Trigger.
+•	Calm Down.
+•	Decision.
+Stage 3
+•	Clue.
+•	Challenges.
+•	Material.
+•	Bridge puzzle.
+•	Crossing.
+Stage 4
+•	Habit clues.
+•	Timeline.
+•	Schedule.
+•	Daily simulation.
+•	Habit tracker.
+Stage 5
+•	NPC.
+•	Dialogue.
+•	Listening.
+•	Connection meter.
+•	Chat mystery.
+Stage 6
+•	Team selection.
+•	Connector.
+•	Network.
+•	Role assignment.
+•	Planning.
+Stage 7
+•	Inspect.
+•	Drag objects.
+•	Snap.
+•	Safety.
+•	Quality meter.
+•	Before-after.
+Gamification
+•	XP.
+•	Stars.
+•	Badge.
+•	Unlock.
+•	Save.
+•	Replay.
+Animation
+•	Character.
+•	Camera.
+•	Object.
+•	UI.
+•	Scene transition.
+•	Reward.
+•	Mobile performance.
+Jika ditemukan bug, perbaiki langsung.
+________________________________________
+32. PERSYARATAN WAJIB
+•	Jangan membuat mockup.
+•	Jangan membuat halaman statis.
+•	Jangan berhenti di dashboard.
+•	Jangan hanya membuat quiz.
+•	Jangan menghilangkan 7 stage.
+•	Jangan mengubah materi BK.
+•	Jangan menghilangkan notebook.
+•	Jangan menghilangkan refleksi.
+•	Jangan menghilangkan final report.
+•	Jangan menghilangkan certificate.
+•	Jangan membuat tombol mati.
+•	Jangan membuat gameplay tanpa kondisi menang.
+•	Jangan membuat objek dekoratif yang diklaim interaktif tetapi tidak berfungsi.
+•	Jangan membuat animasi patah-patah jika dapat dioptimalkan.
+•	Jangan membuat efek berlebihan yang mengganggu.
+•	Jangan meminta data sensitif.
+•	Jangan memberikan feedback merendahkan.
+•	Jangan menghapus progres secara otomatis.
+Semua 7 stage harus benar-benar dapat dimainkan.
+________________________________________
+33. FINAL IMPLEMENTATION COMMAND
+Sekarang langsung bangun aplikasi:
+DETECTIVE BK: MISI 7 JURUS BK HEBAT
+Implementasikan seluruh screen, 3D environment, gameplay, animasi, interaksi, scoring, XP, badge, notebook, refleksi, penyimpanan, laporan, dan sertifikat.
+Prioritas:
+1.	Semua aplikasi dapat dimainkan.
+2.	Ketujuh stage memiliki mekanisme unik.
+3.	Materi BK terintegrasi dengan gameplay.
+4.	Visual 3D cartoon premium.
+5.	Animasi smooth dan natural.
+6.	Kontrol mouse dan touch berfungsi.
+7.	Progress tersimpan.
+8.	Reward berfungsi.
+9.	Aplikasi responsive.
+10.	Tidak ada bug yang menghalangi gameplay.
+JANGAN HANYA MENULIS KONSEP ATAU KODE CONTOH. IMPLEMENTASIKAN APLIKASI SECARA LANGSUNG DI WORKSPACE.
+Jika sudah selesai membangun:
+•	Jalankan aplikasi.
+•	Test seluruh stage.
+•	Test seluruh tombol.
+•	Test seluruh interaksi.
+•	Test animasi.
+•	Test penyimpanan.
+•	Test responsive.
+•	Perbaiki seluruh masalah yang ditemukan.
+Jangan berhenti setelah Stage 1.
+Jangan berhenti setelah membuat dashboard.
+Lanjutkan sampai seluruh 7 stage dapat dimainkan dan pemain dapat memperoleh final report serta sertifikat.
+Hasil akhir adalah MPI game edukasi BK 3D premium yang benar-benar playable, smooth, interaktif, menarik, edukatif, dan siap digunakan dalam pembelajaran.
+MULAI BANGUN APLIKASI SEKARANG.
+
